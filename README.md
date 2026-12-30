@@ -54,6 +54,7 @@ One page of open-source building blocks for people who run trading and market-da
 | 🧪 **Backtest an idea with an agent** | [Engines](#️-engines-an-agent-can-drive) | [quantstats](https://github.com/ranaroussi/quantstats) for the report |
 | 🏦 **Connect an agent to a broker** | [alpaca-mcp-server](https://github.com/alpacahq/alpaca-mcp-server) on a paper account | [ccxt-mcp](https://github.com/lazy-dinosaur/ccxt-mcp) for crypto |
 | 🗄️ **Query my own tick or bar store** | [mcp-clickhouse](https://github.com/ClickHouse/mcp-clickhouse) | [mcp-server-motherduck](https://github.com/motherduckdb/mcp-server-motherduck) |
+| [Desmath3/metatrader-mcp](https://github.com/Desmath3/metatrader-mcp) | Hosted MT4 and MT5 terminals via the Tickwire API: accounts, positions, orders | MIT | 0 | `read` |
 | 🧠 **Give my agent better habits** | [Agent skills](#-agent-skills) | |
 
 ---
